@@ -1,0 +1,22 @@
+# dsh-browser bundle patch: mounts the browser_* tool family into a dsh profile.
+#
+# Row id `browser` and package name `dsh-browser` are unchanged from 0.1.0, so
+# installing this package replaces that same row instead of adding a second one.
+#
+# Every option below is a top-level key of the plugin config. A nested
+# `launch: { ... }` block is still accepted for backwards compatibility, but it
+# is flattened on load and is not the documented shape.
+- insert:
+    - id: browser
+      name: dsh-browser
+      config:
+        # Launch strategy. Without either key the plugin tries the channels
+        # `chromium`, `chrome`, then `msedge`, so an installed Edge or Chrome is
+        # enough on Windows.
+        # channel: msedge
+        # executablePath: 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
+        # headless: false          # show a window (useful to watch or log in by hand)
+        # userDataDir: ''          # a directory persists cookies and logins across runs
+        # navigationTimeoutMs: 30000
+        # viewport: { width: 1280, height: 800 }
+        # screenshotDir: browser-screenshots

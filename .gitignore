@@ -1,0 +1,4 @@
+node_modules/
+*.tgz
+browser-screenshots/
+.DS_Store

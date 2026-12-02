@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser",
+    "description": "Playwright-powered browser_* tools: open, click through, read and screenshot real web pages, with an independent page per Session."
+  }
+}
