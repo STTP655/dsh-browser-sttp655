@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "浏览器",
-    "description": "基于 Playwright 的 browser_* 工具组：打开网页、点击操作、读取内容并截图，每个会话拥有独立页面。"
+    "description": "基于 Playwright 的 browser_* 工具组：打开网页、点击操作、读取内容并截图，每个会话拥有独立页面。",
+    "detail": "README.zh.md"
   }
 }
