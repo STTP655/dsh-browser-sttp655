@@ -2,6 +2,8 @@
 
 Browser automation for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness): a Playwright-powered `browser_*` tool family so the agent can drive real web pages — fill forms, click through flows, scrape SPA content, and take screenshots it can then view with the `read_image` tool.
 
+English | [中文](README.zh.md)
+
 ## What changed in 0.2.0
 
 - **One page per Session.** Concurrent conversations and subagents no longer navigate out from under each other.
